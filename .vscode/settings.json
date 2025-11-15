@@ -1,0 +1,10 @@
+{
+    "recon.foundryConfigPath": "InverseFinance__JuniorDola/foundry.toml",
+    "recon.defaultFuzzer": "Echidna",
+    "recon.echidna.mode": "assertion",
+    "recon.medusa.testLimit": 1000,
+    "coverage-gutters.manualCoverageFilePaths": [
+        "/home/aman/Desktop/audits/2025-11-inverse-finance-junior-tranche-amankakar/InverseFinance__JuniorDola/echidna/covered.1763105929.lcov"
+    ],
+    "recon.echidna.testLimit": 100000
+}

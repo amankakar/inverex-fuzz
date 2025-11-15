@@ -1,0 +1,251 @@
+{
+  "InverseFinance__JuniorDola/out/FiRMSlashingModule.sol/FiRMSlashingModule.json": {
+    "enabled": true,
+    "functions": [
+      {
+        "signature": "acceptGov()",
+        "actor": "actor",
+        "mode": "normal"
+      },
+      {
+        "signature": "allowMarket(address)",
+        "actor": "actor",
+        "mode": "normal"
+      },
+      {
+        "signature": "disallowMarket(address)",
+        "actor": "actor",
+        "mode": "normal"
+      },
+      {
+        "signature": "setActivationDelay(uint256)",
+        "actor": "actor",
+        "mode": "catch"
+      },
+      {
+        "signature": "setGuardian(address)",
+        "actor": "actor",
+        "mode": "normal"
+      },
+      {
+        "signature": "setMaxCollateralValue(uint256)",
+        "actor": "actor",
+        "mode": "normal"
+      },
+      {
+        "signature": "setMinDebt(uint256)",
+        "actor": "actor",
+        "mode": "normal"
+      },
+      {
+        "signature": "setPendingGov(address)",
+        "actor": "actor",
+        "mode": "normal"
+      },
+      {
+        "signature": "slash(address,address)",
+        "actor": "actor",
+        "mode": "fail"
+      }
+    ],
+    "separated": true
+  },
+  "InverseFinance__JuniorDola/out/LinearInterpolationDelayModel.sol/LinearInterpolationDelayModel.json": {
+    "enabled": true,
+    "functions": [
+      {
+        "signature": "acceptGov()",
+        "actor": "actor",
+        "mode": "normal"
+      },
+      {
+        "signature": "setMaxDelay(uint96)",
+        "actor": "actor",
+        "mode": "normal"
+      },
+      {
+        "signature": "setMaxDelayThresholdBps(uint16)",
+        "actor": "actor",
+        "mode": "normal"
+      },
+      {
+        "signature": "setMinDelay(uint96)",
+        "actor": "actor",
+        "mode": "normal"
+      },
+      {
+        "signature": "setPendingGov(address)",
+        "actor": "actor",
+        "mode": "normal"
+      }
+    ],
+    "separated": true
+  },
+  "InverseFinance__JuniorDola/out/WithdrawalEscrow.sol/WithdrawalEscrow.json": {
+    "enabled": true,
+    "functions": [
+      {
+        "signature": "acceptGov()",
+        "actor": "actor",
+        "mode": "normal"
+      },
+      {
+        "signature": "cancelWithdrawal()",
+        "actor": "actor",
+        "mode": "normal"
+      },
+      {
+        "signature": "completeWithdraw()",
+        "actor": "actor",
+        "mode": "normal"
+      },
+      {
+        "signature": "getWithdrawDelay(uint256,uint256,address)",
+        "actor": "actor",
+        "mode": "normal"
+      },
+      {
+        "signature": "initialize(address)",
+        "actor": "actor",
+        "mode": "normal"
+      },
+      {
+        "signature": "queueWithdrawal(uint256,uint256)",
+        "actor": "actor",
+        "mode": "catch"
+      },
+      {
+        "signature": "setExitWindow(uint256)",
+        "actor": "actor",
+        "mode": "normal"
+      },
+      {
+        "signature": "setGov(address)",
+        "actor": "actor",
+        "mode": "normal"
+      },
+      {
+        "signature": "setWithdrawDelayModel(address)",
+        "actor": "actor",
+        "mode": "normal"
+      },
+      {
+        "signature": "setWithdrawFee(uint256)",
+        "actor": "actor",
+        "mode": "normal"
+      }
+    ],
+    "separated": true
+  },
+  "InverseFinance__JuniorDola/out/jDola.sol/JDola.json": {
+    "enabled": true,
+    "functions": [
+      {
+        "signature": "acceptGov()",
+        "actor": "actor",
+        "mode": "normal"
+      },
+      {
+        "signature": "approve(address,uint256)",
+        "actor": "actor",
+        "mode": "normal"
+      },
+      {
+        "signature": "buyDbr(uint256,uint256,address)",
+        "actor": "actor",
+        "mode": "normal"
+      },
+      {
+        "signature": "deposit(uint256,address)",
+        "actor": "actor",
+        "mode": "normal"
+      },
+      {
+        "signature": "donate(uint256)",
+        "actor": "actor",
+        "mode": "normal"
+      },
+      {
+        "signature": "initialize(uint256,uint256)",
+        "actor": "actor",
+        "mode": "normal"
+      },
+      {
+        "signature": "mint(uint256,address)",
+        "actor": "actor",
+        "mode": "normal"
+      },
+      {
+        "signature": "permit(address,address,uint256,uint256,uint8,bytes32,bytes32)",
+        "actor": "actor",
+        "mode": "normal"
+      },
+      {
+        "signature": "redeem(uint256,address,address)",
+        "actor": "actor",
+        "mode": "normal"
+      },
+      {
+        "signature": "setDbrReserve(uint256)",
+        "actor": "actor",
+        "mode": "normal"
+      },
+      {
+        "signature": "setDolaReserve(uint256)",
+        "actor": "actor",
+        "mode": "normal"
+      },
+      {
+        "signature": "setMaxYearlyRewardBudget(uint256)",
+        "actor": "actor",
+        "mode": "normal"
+      },
+      {
+        "signature": "setOperator(address)",
+        "actor": "actor",
+        "mode": "normal"
+      },
+      {
+        "signature": "setPendingGov(address)",
+        "actor": "actor",
+        "mode": "normal"
+      },
+      {
+        "signature": "setSlashingModule(address,bool)",
+        "actor": "actor",
+        "mode": "normal"
+      },
+      {
+        "signature": "setYearlyRewardBudget(uint256)",
+        "actor": "actor",
+        "mode": "normal"
+      },
+      {
+        "signature": "slash(uint256)",
+        "actor": "actor",
+        "mode": "normal"
+      },
+      {
+        "signature": "sweep(address,uint256,address)",
+        "actor": "actor",
+        "mode": "normal"
+      },
+      {
+        "signature": "transfer(address,uint256)",
+        "actor": "actor",
+        "mode": "normal"
+      },
+      {
+        "signature": "transferFrom(address,address,uint256)",
+        "actor": "actor",
+        "mode": "normal"
+      },
+      {
+        "signature": "withdraw(uint256,address,address)",
+        "actor": "actor",
+        "mode": "normal"
+      }
+    ],
+    "separated": true
+  }
+}
